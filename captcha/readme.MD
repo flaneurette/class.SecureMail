@@ -3,7 +3,7 @@
 
 Standalone Captcha which does not require the class. 
 
-![Image of Captcha](https://raw.githubusercontent.com/flaneurette/class.SecureMail/56c2a651f9bb6ef1b62d1def915772559ca4dbd8/captcha/example.png)
+![Image of Captcha](https://raw.githubusercontent.com/activelore/class.SecureMail/56c2a651f9bb6ef1b62d1def915772559ca4dbd8/captcha/example.png)
 
 The captcha image does not require the class. By default it does not show a captcha. To enable the use of a captcha, some additional code is required:
 
